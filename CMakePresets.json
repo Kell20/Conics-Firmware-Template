@@ -10,7 +10,7 @@
 		{
 			"name": "base",
 			"hidden": true,
-			"generator": "Ninja",
+			"generator": "Unix Makefiles",
 			"toolchainFile": "${sourceDir}/toolchain_file/ToolChain.cmake"
 		},
 		

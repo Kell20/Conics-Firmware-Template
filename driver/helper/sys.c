@@ -1,7 +1,9 @@
 #include "sys.h"
 
-void pr_sysinit(){
-    
+void pr_sysinit()
+{
+    HAL_Init();
+  
     RCC_OscInitTypeDef RCC_OscInitStruct = {0};
     RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
 
@@ -43,7 +45,6 @@ void pr_sysinit(){
     Error_Handler();
     }
     
-    HAL_Init();
 }
 
 
